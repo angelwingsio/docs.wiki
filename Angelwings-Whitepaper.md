@@ -20,7 +20,7 @@ Angelwings will enable donators to send any amount of money anywhere in an insta
 
 The main problem with donations is not only whether or not the intended recipient receive the funds, but that the intended recipient truly deserve the donations and it is being put to its intended use. Through Angelwings.io DAC, token holders will be able to vote 21 Master Validators. These 21 Master Validators will then elect Angel Validators.
 
-**Duties of Master Validators**
+**Master Validators**
 
 Master Validators will function like a master admin, in charge of everything macro. Duties of Master Validators include:
 * Keeping the blockchain running smoothly, solve any bugs that may arise in a timely manner.
@@ -28,18 +28,20 @@ Master Validators will function like a master admin, in charge of everything mac
 * Vote for inflation that will be used as rewards for Master Validators and Angel Validators
 * Secure interoperability with other blockchains / organization who wants to make a contribution,
 * Elect full time Angel Validators.
-* Check the work of all Angel Validators with a community designed Standard Operating Procedures (SOP).
+* Check & audit the work of all Angel Validators with a community designed Standard Operating Procedures (SOP).
 * Secure life liberty and property for the angelwings community. 
+
 Master Validators will be limited to 21, with backup of 100. Token holders will be able to stake their tokens in order to vote for Master Validators. Master Validators and the backup will be rewarded through token inflation in proportion with votes received. Master Validators can be a group or an organization.
 
-**Duties of Angel Validators**
+**Angel Validators**
 
 Angel Validators will be validating whether or not the intended organization / entity / individual truly need the donations, and that they are the intended and authorized party. Their duties include:
 * Validate physically and will be accountable for every validation and signatures that they made. Exceptions may be made for highly remote areas, but are no less accountable.
 * There will be no limit for the number of Angel Validators, as they are needed to be present in every city in the world. 
 * Every funds requested to be pulled by donation recipient will require the signature of Angel Validators. The amount of signatures required can be adjusted to the amount of funds being pulled. 
-* Angel Validators will be valid once they are elected by at least 3 Master Validators, and have to be re-elected every 30 days. 
-* In order to receive token rewards, Angel Validators will have to be validated by at least 3 Master Validators. * Angel Validators should be an individual, rewarded through token inflation equivalent to the salary of full time social worker.
+* Angel Validators will be active once they are elected by at least 3 Master Validators, and have to be re-elected every 30 days. 
+* In order to receive token rewards, Angel Validators will have to be validated by at least 3 Master Validators. 
+* Angel Validators should be an individual, rewarded through token inflation equivalent to the salary of full time social worker.
 
 **Angel Donators**
 
