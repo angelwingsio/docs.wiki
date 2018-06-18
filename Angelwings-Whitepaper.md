@@ -36,9 +36,9 @@ Anyone who hold angelwing token will be able to donate their tokens to the desir
 
 In order to pull a donation pool from the wallet, a donation recipient must request a signature from Angel Validators. An Angel Validator can sign to the same donation pool once per 168 hours (7 days). Pull requests will need varying number of signatures, depending on the amount requested.
 
-$1 -$1,000 = 1 signature
-$1,000< up to $10,000 = 2 signatures from 2 different Angel Validators
-$10,000< up to $100,000 = 3 signatures from 3 different Angel Validators
-$100,000< up to $1,000,000 = 4 signatures from 4 different Angel Validators
+* $1 -$1,000 = 1 signature
+* $1,000< up to $10,000 = 2 signatures from 2 different Angel Validators
+* $10,000< up to $100,000 = 3 signatures from 3 different Angel Validators
+* $100,000< up to $1,000,000 = 4 signatures from 4 different Angel Validators
 
 
