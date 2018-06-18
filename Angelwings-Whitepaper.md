@@ -22,11 +22,24 @@ The main problem with donations is not only whether or not the intended recipien
 
 **Duties of Master Validators**
 
-Master Validators will be the ones who add or remove feature on angelwings.io, vote for inflation, secure interoperability with other blockchains / organization who wants to make a contribution, elect full time Angel Validators and secure life liberty and property for the angelwings community. Master Validators will be limited to 21, with backup of 100. Token holders will be able to stake their tokens in order to vote for Master Validators. Master Validators and the backup will be rewarded through token inflation in proportion with votes received. Master Validators can be a group or an organization.
+Master Validators will function like a master admin, in charge of everything macro. Duties of Master Validators include:
+* Keeping the blockchain running smoothly, solve any bugs that may arise in a timely manner.
+* Add or remove feature on angelwings.io
+* Vote for inflation that will be used as rewards for Master Validators and Angel Validators
+* Secure interoperability with other blockchains / organization who wants to make a contribution,
+* Elect full time Angel Validators.
+* Check the work of all Angel Validators with a community designed Standard Operating Procedures (SOP).
+* Secure life liberty and property for the angelwings community. 
+Master Validators will be limited to 21, with backup of 100. Token holders will be able to stake their tokens in order to vote for Master Validators. Master Validators and the backup will be rewarded through token inflation in proportion with votes received. Master Validators can be a group or an organization.
 
 **Duties of Angel Validators**
 
-Angel Validators will be validating whether or not the intended organization / entity / individual truly need the donations, and that they are the intended and authorized party. They will have to validate physically and will be accountable for every validation and signatures that they made. There will be no limit for the number of Angel Validators, as they are needed to be present in every city in the world. Every funds requested to be pulled by donation recipient will require the signature of Angel Validators. The amount of signatures can be adjusted to the amount of funds being pulled. Angel Validators will be valid once they are elected by at least 3 Master Validators, and have to be re-elected every 30 days. In order to receive token rewards, Angel Validators will have to be validated by at least 3 Master Validators. Angel Validators can be an individual or organization, rewarded through token inflation equivalent to the salary of full time social worker.
+Angel Validators will be validating whether or not the intended organization / entity / individual truly need the donations, and that they are the intended and authorized party. Their duties include:
+* Validate physically and will be accountable for every validation and signatures that they made. Exceptions may be made for highly remote areas, but are no less accountable.
+* There will be no limit for the number of Angel Validators, as they are needed to be present in every city in the world. 
+* Every funds requested to be pulled by donation recipient will require the signature of Angel Validators. The amount of signatures required can be adjusted to the amount of funds being pulled. 
+* Angel Validators will be valid once they are elected by at least 3 Master Validators, and have to be re-elected every 30 days. 
+* In order to receive token rewards, Angel Validators will have to be validated by at least 3 Master Validators. * Angel Validators should be an individual, rewarded through token inflation equivalent to the salary of full time social worker.
 
 **Angel Donators**
 
@@ -40,5 +53,7 @@ In order to pull a donation pool from the wallet, a donation recipient must requ
 * $1,000< up to $10,000 = 2 signatures from 2 different Angel Validators
 * $10,000< up to $100,000 = 3 signatures from 3 different Angel Validators
 * $100,000< up to $1,000,000 = 4 signatures from 4 different Angel Validators
+
+Donation recipient have to state a donation target, at any amount, and whether the target is one-time donation, weekly or monthly donation. Promoted donations that has received their targeted funds will be remove from promotions, all promotion fees will be stopped. However, Angel Donators can still donate to their intended recipient with a notice that donation target has been met.
 
 
