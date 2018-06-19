@@ -31,31 +31,36 @@ Master Validators will function like a master admin, in charge of everything mac
 * Check & audit the work of all Angel Validators with a community designed Standard Operating Procedures (SOP).
 * Secure life liberty and property for the angelwings community. 
 
-Master Validators will be limited to 21, with backup of 100. Token holders will be able to stake their tokens in order to vote for Master Validators. Master Validators and the backup will be rewarded through token inflation in proportion with votes received. Master Validators can be a group or an organization.
+Master Validators will be voted in by token holders. The top to 21 voted in will be the active Master Validators. Token holders will be able to stake their tokens in order to vote for Master Validators. Master Validators and the backup will be rewarded through token inflation in proportion with votes received.
 
 **Angel Validators**
 
-Angel Validators will be validating whether or not the intended organization / entity / individual truly need the donations, and that they are the intended and authorized party. Their duties include:
-* Validate physically and will be accountable for every validation and signatures that they made. Exceptions may be made for highly remote areas, but are no less accountable.
-* There will be no limit for the number of Angel Validators, as they are needed to be present in every city in the world. 
+Angel Validators will be validating whether or not the intended organization / entity / individual truly need the donations, and that they are the intended and authorized party to receive the funds. Their duties include:
+* Validate campaign beneficiary and do a due diligence. Ideally they should be in the near vicinity of the campaign beneficiary, or at least in the same region. Exceptions may be made for highly remote areas, but are no less accountable.
+* Investigate any flagged and suspicious campaign activity. Present all facts that is found to the community.
+* Stop any campaign that is found to be fraudulent or dishonest in their commitment.
+* Change of campaign custody if an account is found to not be the intended recipient or has been compromised.
+* There will be no limit for the number of Angel Validators, as they are preferably needed to be geographically diverse. 
 * Every funds requested to be pulled by donation recipient will require the signature of Angel Validators. The amount of signatures required can be adjusted to the amount of funds being pulled. 
 * Angel Validators will be active once they are elected by at least 3 Master Validators, and have to be re-elected every 30 days. 
 * In order to receive token rewards, Angel Validators will have to be validated by at least 3 Master Validators. 
 * Angel Validators should be an individual, rewarded through token inflation equivalent to the salary of full time social worker.
 
-**Angel Donators**
+**Token Holders & Angel Donators**
 
-Anyone who hold angelwing token will be able to donate their tokens to the desired recipient, as well as to stake their token to promote the intended recipient or vote for Master Validators. No fees are taken when making a donation or staking to vote for Master Validators. A fee of 1% per day will be taken off when an Angel Donator stake to promote their desired recipient. 0.5% of this will go to the promoted recipient, while 0.5% tokens will be burned. Angel Donator will be able to increase the fee percentage to be received by the promoted recipient. Angel Donators will be able to move their tokens 24 hours after an unstake request.
+Anyone who hold angelwing token will be able to donate their tokens to the desired campaign, as well as to stake their token to promote the campaign or vote for Master Validators. No fees are taken when making a donation or staking to vote for Master Validators. A fee of 1% per day will be taken off when an Angel Donator stake to promote their desired campaign. 0.5% of this will go to the promoted recipient, while 0.5% tokens will be burned. Angel Donator will be able to increase the fee percentage to be received by the promoted recipient. Angel Donators will be able to move their tokens 24 hours after an unstake request.
 
 **Donation Recipient**
 
-In order to pull a donation pool from the wallet, a donation recipient must request a signature from Angel Validators. An Angel Validator can sign to the same donation pool once per 168 hours (7 days). Pull requests will need varying number of signatures, depending on the amount requested.
+Every request start with a donation campaign, informing the community what is the problem, brief profile of the beneficiary, proposed solution, actions to be taken, required funds and time frame. After the campaign is over, a donation recipient must request a signature from Angel Validators in order to pull the funds from the campaign wallet. An Angel Validator can sign to the same campaign author once per 168 hours (7 days). Pull requests will need varying number of signatures, depending on the amount requested.
 
-* $1 -$1,000 = 1 signature
+* $1 up to $1,000 = 1 signature
 * $1,000< up to $10,000 = 2 signatures from 2 different Angel Validators
 * $10,000< up to $100,000 = 3 signatures from 3 different Angel Validators
 * $100,000< up to $1,000,000 = 4 signatures from 4 different Angel Validators
 
-Donation recipient have to state a donation target, at any amount, and whether the target is one-time donation, weekly or monthly donation. Promoted donations that has received their targeted funds will be remove from promotions, all promotion fees will be stopped. However, Angel Donators can still donate to their intended recipient with a notice that donation target has been met.
+Promoted campaigns that has received their targeted funds will be removed from their promotional position, all promotional fees will be stopped. However, Angel Donators can still donate to their intended recipient with a notice that donation target has been met.
+
+Campaign authors have 30 days to make pull requests. After a pull request has been made, no funds can be received from the campaign. Angel Validators will then have have 30 days to sign off the pull request and do any due diligence. After the required number of signatures has been met, the funds will be transferred from a campaign fund to the beneficiary wallet. All funds, except for burned tokens, will be fully refunded.
 
 
