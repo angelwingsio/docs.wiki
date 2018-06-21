@@ -25,8 +25,8 @@ The main problem with donations is not only whether or not the intended recipien
 Master Validators will function like a master admin, in charge of everything macro. Duties of Master Validators include:
 * Keeping the blockchain running smoothly, solve any bugs that may arise in a timely manner.
 * Add or remove feature on angelwings.io
-* Vote for inflation that will be used as rewards for Master Validators and Angel Validators
-* Secure interoperability with other blockchains / organization who wants to make a contribution,
+* Vote for inflation that will be used as rewards for Master Validators and Angel Validators.
+* Secure interoperability with other blockchains / organization who wants to make a contribution.
 * Elect full time Angel Validators.
 * Check & audit the work of all Angel Validators with a community designed Standard Operating Procedures (SOP).
 * Secure life liberty and property for the angelwings community. 
@@ -61,6 +61,6 @@ Every request start with a donation campaign, informing the community what is th
 
 Promoted campaigns that has received their targeted funds will be removed from their promotional position, all promotional fees will be stopped. However, Angel Donators can still donate to their intended recipient with a notice that donation target has been met.
 
-Campaign authors have 30 days to make pull requests. After a pull request has been made, no funds can be received from the campaign. Angel Validators will then have have 30 days to sign off the pull request and do any due diligence. After the required number of signatures has been met, the funds will be transferred from a campaign fund to the beneficiary wallet. All funds, except for burned tokens, will be fully refunded.
+Campaign authors have 30 days to make pull requests. After a pull request has been made, no funds can be received from the campaign. Angel Validators will then have have 30 days to sign off the pull request and do any due diligence. After the required number of signatures has been met, the funds will be transferred from a campaign fund to the beneficiary wallet. All funds, except for burned tokens, will be fully refunded to the donators if this 30 day time limit expired.
 
 
