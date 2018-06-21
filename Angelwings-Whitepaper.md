@@ -1,4 +1,4 @@
-A decentralized social donation platform by the community, for the community.
+A peer to peer decentralized social donation platform by the community, for the community.
 
 Created by : Mark Hazel
 
